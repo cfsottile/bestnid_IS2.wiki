@@ -16,10 +16,11 @@
 - Se pierden datos del software por un fallo de software/hardware
 - Se pierden documentos del desarrollo del software por un fallo de software/hardware
 - Se destruyen equipos de hardware por motivos imprevistos.
-- La otra empresa se funde
+- La empresa cliente se funde
 - Las tecnologías utilizadas se vuelven obsoletas
 - El diseño de software resulta poco flexible y/o extensible.
 - La GUI es rechazada por el cliente.
+- La empresa cliente decide que no es rentable continuar con el proyecto.
 
 #### Basándose en la experiencia
 - Mala comunicación con el cliente
@@ -41,3 +42,31 @@
     
 #### Quitados
 - El presupuesto no cubre el proyecto
+
+## Análisis
+#### Escala de probabilidades
+
+- Muy improbable -> < 10%
+- Improbable -> 10% - 25%
+- Moderado -> 25% - 50%
+- Probable -> 50% - 75%
+- Muy probable -> > 75%
+
+#### Escala de impacto
+
+- **1 - Catastrófico**: provocaría la cancelación del proyecto.
+- **2 - Serio**: provocaría reducción importante de rendimiento, retrasos en los plazos de entrega y/o gran incremento del costo.
+- **3 - Tolerable**: reducción de rendimiento, retrasos en los plazos, incrementos en el costo, pero todos de menor envergadura.
+- **4 - Insignificante**: muy poca afectación sobre el proyecto.
+
+##### Capacitación deficiente
+- Probabilidad: 30%
+- Impacto: 3
+- Encargado: Iron
+
+##### El tiempo estimado no alcanza
+- Probabilidad: 0,7
+    - Motivo: falta de experiencia al momento de estimar.
+- Impacto: 2
+    - Motivo: implicaría importantes retrasos en los plazos de entrega e incrementos en los costos.
+- Encargado: Cristian
