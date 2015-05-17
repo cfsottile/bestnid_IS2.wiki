@@ -70,3 +70,5 @@
 - Impacto: 2
     - Motivo: implicaría importantes retrasos en los plazos de entrega e incrementos en los costos.
 - Encargado: Cristian
+
+##### 
