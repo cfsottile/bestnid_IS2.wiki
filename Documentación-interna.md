@@ -109,6 +109,13 @@
     - Motivo: Dependiendo de la complejidad de dichos cambios, reflejarlos en el código puede llevar un tiempo y esfuerzo considerable, dando lugar a retrasos o incrementos en los gastos
 - Encargado: Ignacio Nicolas Babbini
 
+##### Cancelación del Proyecto
+- Probabilidad: 5%
+    - Motivo: La empresa cliente decide descontinuar el proyecto por alguna inconformidad, ya sea por el presupuesto, los tiempos acordados, el diseño de la aplicación, etc.
+- Impacto: 1
+    - Motivo: Manga de cagones
+- Encargado: 
+
 ##### NOMBRE
 - Probabilidad:
     - Motivo: 
