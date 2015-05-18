@@ -86,6 +86,26 @@
     - Motivo: La falta de un integrante baja la velocidad de trabajo, y pone en peligro los plazos del proyecto.
 - Encargado: Aparicio Natalia
 
+##### Reducción de Dedicación
+- Probabilidad: 50%
+    - Motivo: La cantidad de tareas y responsabilidades ajenas al proyecto del los integrantes fluctúa a través del tiempo, pudiendo haber tiempos en que el esfuerzo general sea mas bajo de lo previsto
+- Impacto: 2/3
+    - Motivo: Debido a la sobrecarga de responsabilidades ajenas al proyecto de los integrantes del equipo, la productividad del mismo se verá afectada, pudiendo impactar en las fechas de entrega y/o en la calidad del producto
+- Encargado: Ignacio Nicolas Babbini
+
+##### Inexperiencia con el dominio del Producto
+- Probabilidad: 40%
+    - Motivo: El equipo no es experimentado con el dominio del producto en desarrollo
+- Impacto: 3/4
+    - Motivo: Dada la inexperiencia en el dominio, el equipo deberá utilizar tiempo de desarrollo en la investigación del mismo, también dando a lugar a pasar por alto requerimientos o aspectos influyentes en el producto
+- Encargado: Ignacio Nicolas Babbini
+
+##### Requerimientos Volátiles
+- Probabilidad: 80%
+    - Motivo: Dado el modelo de proceso y la naturaleza del producto, los requerimientos del mismo son propensos a cambiar rápidamente con el paso del tiempo
+- Impacto: 2
+    - Motivo: Dependiendo de la complejidad de dichos cambios, reflejarlos en el código puede llevar un tiempo y esfuerzo considerable, dando lugar a retrasos o incrementos en los gastos
+- Encargado: Ignacio Nicolas Babbini
 
 ##### NOMBRE
 - Probabilidad:
