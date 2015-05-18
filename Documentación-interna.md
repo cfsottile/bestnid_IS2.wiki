@@ -59,11 +59,13 @@
 - **3 - Tolerable**: reducción de rendimiento, retrasos en los plazos, incrementos en el costo, pero todos de menor envergadura.
 - **4 - Insignificante**: muy poca afectación sobre el proyecto.
 
+***
+#### Riesgos Preeliminares
+
 ##### Capacitación deficiente
 - Probabilidad: 30%
 - Impacto: 3
 - Encargado: Iron
-
 
 ##### El tiempo estimado no alcanza
 - Probabilidad: 0,7
