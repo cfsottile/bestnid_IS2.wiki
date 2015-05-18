@@ -11,6 +11,7 @@
 #### Mediante brainstorming
 - Se enferma un integrante
 - Un integrante reduce sus horas de dedicación al proyecto por motivos personales.
+- Un integrante abandona el proyecto
 - La base de datos pierde datos recientes por un fallo eléctrico
 - Se pierden datos del software por un fallo de software/hardware
 - Se pierden documentos del desarrollo del software por un fallo de software/hardware
@@ -63,6 +64,7 @@
 - Impacto: 3
 - Encargado: Iron
 
+
 ##### El tiempo estimado no alcanza
 - Probabilidad: 0,7
     - Motivo: falta de experiencia al momento de estimar.
@@ -70,13 +72,20 @@
     - Motivo: implicaría importantes retrasos en los plazos de entrega e incrementos en los costos.
 - Encargado: Cristian
 
-
 ##### Un integrante reduce sus horas de dedicación al proyecto por motivos personales.
 - Probabilidad: 30%
     - Motivo: Por problemas personales uno baja su rendimiento y concentracion en el proyecto
 - Impacto: 3
     - Motivo: Puede llevarse adelante con el apoyo del equipo en conjunto 
 - Encargado: Aparicio Natalia
+
+##### Un integrante abandona el proyecto
+- Probabilidad: %5
+    - Motivo: Los integrantes del equipo se conocen y estan comprometidos con el proyecto
+- Impacto: 2
+    - Motivo: La falta de un integrante baja la velocidad de trabajo, y pone en peligro los plazos del proyecto.
+- Encargado: Aparicio Natalia
+
 
 ##### NOMBRE
 - Probabilidad:
