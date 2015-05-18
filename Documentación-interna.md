@@ -9,7 +9,6 @@
 - El equipo no tiene experiencia con la tecnología que se usará
 
 #### Mediante brainstorming
-- Corte de luz
 - Se enferma un integrante
 - Un integrante reduce sus horas de dedicación al proyecto por motivos personales.
 - La base de datos pierde datos recientes por un fallo eléctrico
@@ -42,7 +41,7 @@
     
 #### Quitados
 - El presupuesto no cubre el proyecto
-
+- Corte de luz
 ## Análisis
 #### Escala de probabilidades
 
@@ -71,4 +70,17 @@
     - Motivo: implicaría importantes retrasos en los plazos de entrega e incrementos en los costos.
 - Encargado: Cristian
 
-##### 
+
+##### Un integrante reduce sus horas de dedicación al proyecto por motivos personales.
+- Probabilidad: 30%
+    - Motivo: Por problemas personales uno baja su rendimiento y concentracion en el proyecto
+- Impacto: 3
+    - Motivo: Puede llevarse adelante con el apoyo del equipo en conjunto 
+- Encargado: Aparicio Natalia
+
+##### NOMBRE
+- Probabilidad:
+    - Motivo: 
+- Impacto: 
+    - Motivo:
+- Encargado: 
