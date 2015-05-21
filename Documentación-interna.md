@@ -10,36 +10,52 @@
 
 #### Mediante brainstorming
 **- Se enferma un integrante**
+
 **- Un integrante reduce sus horas de dedicación al proyecto por motivos personales.**
+
 **- Un integrante abandona el proyecto**
+
 **- La base de datos pierde datos recientes por un fallo eléctrico**
+
 **- Se pierden datos del software por un fallo de software/hardware**
+
 **- Se pierden documentos del desarrollo del software por un fallo de software/hardware**
+
 **- Se destruyen equipos de hardware por motivos imprevistos.**
+
 **- La empresa cliente se funde**
+
 **- Las tecnologías utilizadas se vuelven obsoletas durante el desarrollo**
+
 **- El diseño de software resulta poco flexible y/o extensible.**
+
 **- La GUI es rechazada por el cliente.**
+
 **- La empresa cliente decide que no es rentable continuar con el proyecto.**
+
 **- No alcanzan las reuniones con los clientes**
 
 
 #### Basándose en la experiencia
 **- Mala comunicación con el cliente**
+
 **- Cambios en los requerimientos de parte del cliente**
 
 #### Analizando categorías
 
 #### Analizando clasificación según secciones
 - Tecnología
-	- Los recursos no son suficientes para realizar las pruebas necesarias (testeo) (?)
+	- Los recursos no son suficientes para realizar las pruebas necesarias (testeo) 
 - Herramientas
 - Personas
+
 	**- Un integrante abandona el proyecto**
 - Requerimientos
 - Organizacionales
 - Estimación
+
 	**- La cantidad de usuarios crece más de lo esperado, superando la cantidad máxima de usuarios conectados al mismo tiempo (1000 por segundo)**
+
     **- El tiempo estimado no alcanza**
     
 #### Quitados
