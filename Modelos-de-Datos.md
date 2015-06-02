@@ -2,14 +2,14 @@
 
 ###User
     -id: Incremental
-    -name: String 50
-    -email: string 50
+    -name: String
+    -email: string
     -password: string 100
-    -dni: string 
+    -dni: string 8
     -bornDate: Date
-    -regDate: TimeStamp
-    -phone: int
-    -ccData: ?
+    -regDate: Date
+    -phone: string 16
+    -ccData: int
 
     -HAS-MANY: auction
     -HAS-MANY: comment
