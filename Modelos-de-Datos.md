@@ -6,10 +6,10 @@
     -email: string
     -password: string 100
     -dni: string 8
-    -bornDate: Date
-    -regDate: Date
+    -born_date: Date
+    -reg_date: Date
     -phone: string 16
-    -ccData: int
+    -cc_data: int
 
     -HAS-MANY: auction
     -HAS-MANY: comment
@@ -18,8 +18,8 @@
 ###Auction
 
     -id: Incremental
-    -startDate: timeStamp
-    -durationInDays: integer
+    -created_at: timeStamp
+    -end_date: integer
     -description: text
     -image: string
 
@@ -41,7 +41,7 @@
 
     -id: Incremental
     -content: text
-    -Date: timestamp
+    -created_at: timestamp
     -response: text
     -responseDate: Date
 
