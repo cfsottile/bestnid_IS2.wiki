@@ -10,6 +10,7 @@
     -reg_date: Date
     -phone: string 16
     -cc_data: int
+    -is_admin: boolean
 
     -HAS-MANY: auction
     -HAS-MANY: comment
